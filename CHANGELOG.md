@@ -3,6 +3,10 @@
 Hydrophone is the module responsible for sending emails.
 This API sends notifications to users for things like forgotten passwords and initial signup.
 
+## 2.1.0 - 2026-12-30
+### Fixed
+- Fix CVE
+
 ## 2.0.0 - 2026-11-16
 ### Breaking changes
 - YLP-1939 remove invitation workflow (invitation routes and `clients/hydrophone` Go client removed)
